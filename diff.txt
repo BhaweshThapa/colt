@@ -1,1 +1,2 @@
 I have created this file to check git fetch command
+I am writing this line from local repo
